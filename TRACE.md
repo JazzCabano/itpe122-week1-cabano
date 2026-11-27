@@ -1,11 +1,17 @@
 ## Part A: Trace a URL
 URL Used: `https://www.dorsu.edu.ph`
 
-Command Used:
-![alt text](commandused.png)
+Command Used: `nslookup www.dorsu.edu.ph`
+
 
 Output:
-![alt text](output.png)
+
+Server:  192.168.1.1
+Address:  192.168.1.1#53
+
+Non-authoritative answer:
+Name:   www.dorsu.edu.ph
+Address: 104.21.30.104
 
 ## The journey of a URL
 
