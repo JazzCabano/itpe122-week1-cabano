@@ -5,13 +5,14 @@ Command Used: `nslookup www.dorsu.edu.ph`
 
 
 Output:
-
-Server:  192.168.1.1
+```text
+Server:  192.168.1.
 Address:  192.168.1.1#53
 
 Non-authoritative answer:
 Name:   www.dorsu.edu.ph
 Address: 104.21.30.104
+```
 
 ## The journey of a URL
 
@@ -29,8 +30,8 @@ There are six stages:
 
 6. Rendering – Finally, the browser turns that code into a visible webpage on screen. It builds the DOM from the HTML and the CSSOM from the styles, calculates each element's position during layout, and paints the pixels—while also sending extra requests to load external CSS, JavaScript, and image files.
 
-
-![My URL trace diagram](images/trace-diagram.png)
+# URL Trace Diagram
+![My URL Trace Diagram](images/trace-diagram.png)
 
 ## Follow-up Questions
 1. In your trace, which computer is the client and which is the server?
