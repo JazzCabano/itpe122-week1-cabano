@@ -34,6 +34,7 @@ There are six stages:
 ![My URL Trace Diagram](images/trace-diagram.png)
 
 ## Follow-up Questions
+
 1. In your trace, which computer is the client and which is the server?
 
 Here, my laptop running Google Chrome is the client sending out the request for the webpage, while the server is the host machine serving the DOrSU site that processes the request and sends the page back to my browser.
